@@ -5,6 +5,7 @@
     "ghcr.io/devcontainers/features/sshd:1": {}
   },
   "updateContentCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "nohup bash .devcontainer/get_data.sh > /dev/null 2>&1 &",
   "customizations": {
     "codespaces": {
       "openFiles": ["fashion_two_classes.ipynb"]
